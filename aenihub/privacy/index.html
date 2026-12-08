@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aenihub privacy policy</title>
+<link rel="icon" href="/aenihub/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><img src="/aenihub/icon.svg" alt=""><a href="/aenihub/">Aenihub</a></header>
+<main>
+  <h1>Aenihub privacy policy</h1>
+  <p class="lead">Effective 7 December 2026.</p>
+
+  <p>Aenihub is a desktop app that runs on your own computer. It has no server, no user accounts and no analytics. The developer never receives your to-dos, your calendar data or anything else about you.</p>
+
+  <h2>Your to-dos and settings</h2>
+  <p>Aenihub reads and writes the Markdown files in the Obsidian vault folder you point it at, and keeps its settings and logs in its own data folder on your computer (<code>Aenihub Data</code>). None of this is sent anywhere by Aenihub.</p>
+
+  <h2>Google user data</h2>
+  <p>Connecting Google Calendar is optional. If you sign in with Google, Aenihub asks for these permissions:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/calendar.app.created</code>: to create one calendar named "Aenihub" and to create, update and delete the timebox events in it.</li>
+    <li><code>https://www.googleapis.com/auth/calendar.readonly</code>: to read the list of your calendars and the events in the calendars you choose to show, so they appear in Aenihub's Schedule, Calendar and Agenda views.</li>
+    <li><code>https://www.googleapis.com/auth/calendar.events</code>: asked for only if you choose to put the timebox blocks in one of your own calendars instead of the "Aenihub" calendar, to create, update and delete those blocks there.</li>
+  </ul>
+
+  <h3>How Aenihub uses it</h3>
+  <p>Google data is used only to show your calendar events next to your to-dos and to keep the timebox blocks for your to-dos in step with Google Calendar in both directions. It is not used for advertising, profiling or any other purpose, and it is not used to train any AI or machine learning model.</p>
+
+  <h3>Where it is stored</h3>
+  <p>Aenihub talks to Google's servers directly from your computer. Calendar data is kept in memory and in Aenihub's data folder on your computer only. Your Google sign-in (the refresh token) is stored encrypted in <code>Aenihub Data/gcal.json</code>, with a key kept on your computer.</p>
+
+  <h3>Sharing</h3>
+  <p>Aenihub does not send your Google data to the developer or to anyone else, and does not sell, rent or share it. There is no analytics, tracking or advertising in Aenihub or on this website, and this website sets no cookies.</p>
+
+  <h3>Limited Use</h3>
+  <blockquote>Aenihub's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</blockquote>
+
+  <h2>Removing access and deleting data</h2>
+  <ul>
+    <li>In Aenihub, Settings, Calendars, press <strong>Sign out</strong>. This deletes the stored sign-in from your computer, so Aenihub can no longer reach your Google Calendar. The "Aenihub" calendar and its blocks stay in your Google Calendar until you delete them there.</li>
+    <li>To also withdraw the permission at Google, remove Aenihub in your Google Account: <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (Third-party apps and services).</li>
+    <li>Deleting Aenihub's data folder removes everything Aenihub stored on your computer.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:privacy@aeni.dev">privacy@aeni.dev</a>.</p>
+</main>
+<footer>Aenihub is made by <a href="/">Aeni</a>. <a href="/aenihub/">About Aenihub</a></footer>
+</body>
+</html>
